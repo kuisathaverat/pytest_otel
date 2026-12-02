@@ -9,7 +9,7 @@ from typing import Any
 from opentelemetry import trace
 
 
-class AttributeConvention(str, enum.Enum):
+class AttributeConvention(enum.StrEnum):
     """Supported attribute conventions for pytest_otel."""
 
     LEGACY = "legacy"
