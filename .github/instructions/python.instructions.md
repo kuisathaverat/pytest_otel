@@ -231,7 +231,7 @@ def test_process_users(sample_users):
 
 ## Modern Python Features
 
-Use modern Python features (Python 3.10+):
+Use modern Python features (Python 3.11+):
 
 ```python
 # Pattern matching (Python 3.10+)
