@@ -29,7 +29,7 @@ from pytest_otel.conventions import (
     set_test_teardown_attributes,
 )
 
-__version__ = "2.4.0"
+__version__ = "2.6.0"
 
 LOGGER = logging.getLogger("pytest_otel")
 service_name: str | None = None
@@ -343,7 +343,7 @@ def pytest_sessionfinish(session: pytest.Session, exitstatus: int) -> None:  # n
 
 
 @pytest.hookimpl(hookwrapper=True)
-def pytest_runtest_call(item: pytest.Item) -> Generator[None, None, None]:
+def pytest_runtest_call(item: pytest.Item) -> Generator[None]:
     global outcome
     assert tracer is not None
     assert session_name is not None
