@@ -29,7 +29,7 @@ from pytest_otel.conventions import (
     set_test_teardown_attributes,
 )
 
-__version__ = "2.6.0"
+__version__ = "2.7.0"
 
 LOGGER = logging.getLogger("pytest_otel")
 service_name: str | None = None
